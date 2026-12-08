@@ -18,7 +18,11 @@ My work has been product and developer marketing, community and advocate program
 
 ## Recent projects
 
-I made these work samples in November 2026, working solo with an AI coding partner.
+I built these independent projects with AI coding partners in November and December 2026.
+
+**[Maintainer Monitor](https://beegrrl.github.io/maintainer-brief.html)** <img src="assets/open-source-programs.svg" alt="Open source programs" align="absmiddle"> · December 2026
+<br>
+**Who can help when an open source project asks for feedback?** My monitor collected three announcements in a week. I’d ask the tutorial owner to try the tutorial against an early build of PyTorch. The RSSN authors wanted to know how their math software felt to someone using Python. I’d send one of their examples to a colleague who does calculations in Python. [See the code and the posts I worked from.](https://github.com/beegrrl/beegrrl.github.io/tree/main/projects/maintainer-monitor)
 
 **[Call-to-Card](https://beegrrl.github.io/call-to-card.html)** <img src="assets/sales-enablement.svg" alt="Sales enablement" align="absmiddle"> · About 4 hours
 <br>
